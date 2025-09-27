@@ -1,0 +1,256 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    max-width: 1440px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* Base colors */
+    --background: 0 0% 100%;
+    --foreground: 225 15% 15%;
+
+    /* Card system */
+    --card: 0 0% 100%;
+    --card-foreground: 225 15% 15%;
+
+    /* Popover system */
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 15% 15%;
+
+    /* Primary - Technology Blue */
+    --primary: 217 91% 35%;
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 217 91% 45%;
+    --primary-dark: 217 91% 25%;
+
+    /* Secondary - Professional Gray */
+    --secondary: 215 25% 97%;
+    --secondary-foreground: 225 15% 15%;
+
+    /* Muted colors */
+    --muted: 215 25% 97%;
+    --muted-foreground: 225 7% 45%;
+
+    /* Accent - Innovation Teal */
+    --accent: 175 70% 41%;
+    --accent-foreground: 0 0% 98%;
+    --accent-light: 175 70% 51%;
+
+    /* Success - Growth Green */
+    --success: 145 63% 42%;
+    --success-foreground: 0 0% 98%;
+
+    /* Warning */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 98%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Border and input */
+    --border: 215 25% 88%;
+    --input: 215 25% 88%;
+    --ring: 217 91% 35%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 35%), hsl(175 70% 41%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 35%) 0%, hsl(175 70% 41%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(215 25% 97%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -2px hsl(217 91% 35% / 0.1);
+    --shadow-medium: 0 8px 30px -4px hsl(217 91% 35% / 0.15);
+    --shadow-strong: 0 20px 40px -8px hsl(217 91% 35% / 0.2);
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Base colors */
+    --background: 225 25% 8%;
+    --foreground: 0 0% 95%;
+
+    /* Card system */
+    --card: 225 25% 10%;
+    --card-foreground: 0 0% 95%;
+
+    /* Popover system */
+    --popover: 225 25% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    /* Primary - Technology Blue */
+    --primary: 217 91% 45%;
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 217 91% 55%;
+    --primary-dark: 217 91% 35%;
+
+    /* Secondary */
+    --secondary: 225 25% 15%;
+    --secondary-foreground: 0 0% 95%;
+
+    /* Muted colors */
+    --muted: 225 25% 15%;
+    --muted-foreground: 225 7% 65%;
+
+    /* Accent - Innovation Teal */
+    --accent: 175 70% 51%;
+    --accent-foreground: 0 0% 98%;
+    --accent-light: 175 70% 61%;
+
+    /* Success */
+    --success: 145 63% 52%;
+    --success-foreground: 0 0% 98%;
+
+    /* Warning */
+    --warning: 38 92% 60%;
+    --warning-foreground: 0 0% 98%;
+
+    /* Destructive */
+    --destructive: 0 84% 70%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Border and input */
+    --border: 225 25% 18%;
+    --input: 225 25% 18%;
+    --ring: 217 91% 45%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 45%), hsl(175 70% 51%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 45%) 0%, hsl(175 70% 51%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(225 25% 8%) 0%, hsl(225 25% 12%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -2px hsl(0 0% 0% / 0.3);
+    --shadow-medium: 0 8px 30px -4px hsl(0 0% 0% / 0.4);
+    --shadow-strong: 0 20px 40px -8px hsl(0 0% 0% / 0.5);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Ensure proper box model for all elements */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  /* Remove default margins and paddings */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  ul,
+  ol,
+  li,
+  figure,
+  figcaption,
+  blockquote,
+  dl,
+  dd {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Ensure images are responsive */
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Remove default list styles */
+  ul,
+  ol {
+    list-style: none;
+  }
+
+  /* Remove default button styles */
+  button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+
+  /* Ensure proper focus styles */
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* Hover Glow Effect */
+  .hover-glow {
+    transition: all 0.3s ease;
+  }
+
+  .hover-glow:hover {
+    box-shadow: var(--shadow-strong);
+    transform: translateY(-2px);
+  }
+
+  /* Background Pattern */
+  .bg-pattern {
+    background-image: radial-gradient(circle at 1px 1px, hsl(var(--muted-foreground) / 0.1) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+}
